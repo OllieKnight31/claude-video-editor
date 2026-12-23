@@ -1,0 +1,9 @@
+{
+  "name": "Your brand",
+  "format": "1080x1920",
+  "colours": { "background": "#0B0B0B", "text": "#FFFFFF", "accent": "#FFFFFF" },
+  "font": "Inter",
+  "captions": "two to four words at a time, sentence case, above the chin",
+  "voice": "plain and direct",
+  "never": ["music unless I ask", "emoji"]
+}

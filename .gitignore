@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+.env
+brand.json
+work/
+references/*
+footage/*
+renders/*
+!.gitkeep
+# installed by setup.sh, always fetched fresh from their makers
+.claude/skills/*
+!.claude/skills/edit-my-video/
+.agents/
+skills-lock.json
